@@ -15,3 +15,9 @@
 Рисунок:
 
 ![My alt tag](myimagefile.png)
+
+Что-то:
+
+-1
+-2
+-3
